@@ -1,0 +1,409 @@
+/* ============================================================================
+ * CFW Theme #2: 水墨 · 墨夜宣纸无框 (Sumi Night Ink-Wash Frameless)
+ * Palette: 墨夜 #141311 · 宣墨白 #ECE6DA · 赭金 #C9A25B · 朱砂 #D95F4C ·
+ *          抹茶 #7FA37A · 靛蓝 #8BA4C7
+ * ============================================================================ */
+
+html.cfw-skin-washi,
+html.cfw-skin-washi body,
+html.cfw-skin-washi :root,
+html.cfw-skin-washi .theme-dark,
+html.cfw-skin-washi .theme-light {
+  --bgc: #141311 !important;
+  --fgc: #ECE6DA !important;
+  --bc: rgba(236, 230, 218, 0.11) !important;
+  --mbgc: #181614 !important;
+  --shadow: rgba(0, 0, 0, 0.30) !important;
+  --general-item-bgc: #1D1B18 !important;
+  --general-title-c: #ECE6DA !important;
+  --general-clickable-border-c: rgba(201, 162, 91, 0.32) !important;
+  --general-interface-card-bgc: #1B1916 !important;
+  --general-interface-card-fgc: #ECE6DA !important;
+  --general-interface-card-quote-bgc: #26231F !important;
+  --general-settings-icon-c: #C9A25B !important;
+  --proxy-fake-item-bgc: #161513 !important;
+  --proxy-item-now-fgc: #141311 !important;
+  --proxy-item-now-bgc: #C9A25B !important;
+  --proxy-item-type-bgc: rgba(201, 162, 91, 0.13) !important;
+  --proxy-item-type-fgc: #C9A25B !important;
+  --proxy-item-border-c: transparent !important;
+  --proxy-item-selected-border-c: #D95F4C !important;
+  --proxy-item-bgc: transparent !important;
+  --proxy-item-hint-c: #8E8678 !important;
+  --proxy-item-subs-fgc: #ECE6DA !important;
+  --proxy-item-subs-bgc: rgba(236, 230, 218, 0.10) !important;
+  --proxy-item-subs-used-bgc: #C9A25B !important;
+  --proxy-item-latency-online-c: #7FA37A !important;
+  --proxy-item-latency-offline-c: #D95F4C !important;
+  --mode-switcher-selected-bgc: #D95F4C !important;
+  --mode-switcher-selected-fgc: #FAF6EE !important;
+  --mode-switcher-normal-bgc: #1B1916 !important;
+  --mode-switcher-normal-fgc: #8E8678 !important;
+  --log-item-border-c: rgba(236, 230, 218, 0.07) !important;
+  --log-item-rule-c: #C9A25B !important;
+  --log-item-payload-c: #8BA4C7 !important;
+  --log-list-border-c: rgba(236, 230, 218, 0.10) !important;
+  --profile-card-bgc: rgba(26, 24, 21, 0.50) !important;
+  --profile-card-hint-c: #C9A25B !important;
+  --profile-list-item-bgc: #25221E !important;
+  --profile-list-item-cur-bgc: #2E241E !important;
+  --feedback-link-c: #C9A25B !important;
+  --status-bgc: #100F0D !important;
+  --status-close-hover: rgba(217, 95, 76, 0.20) !important;
+  --switch-bgc: #2E2B26 !important;
+  --switch-bgc-second: #22201C !important;
+  --menu-fgc: #B5AC9D !important;
+  --scroll-bar-bgc: #34302A !important;
+  --input-bgc: #171513 !important;
+  --input-phc: #6E675C !important;
+  --error-text: #D95F4C !important;
+  --mask-c: rgba(12, 11, 9, 0.72) !important;
+  --setting-input-bgc: #171513 !important;
+  --setting-item-hover-bgc: rgba(201, 162, 91, 0.10) !important;
+}
+
+/* Typography (NEVER use universal * and keep TwemojiMozilla at the END of BOTH stacks!) */
+html.cfw-skin-washi,
+html.cfw-skin-washi body,
+html.cfw-skin-washi #app,
+html.cfw-skin-washi input,
+html.cfw-skin-washi textarea,
+html.cfw-skin-washi select,
+html.cfw-skin-washi button {
+  font-family: "Microsoft YaHei UI", "PingFang SC", "Segoe UI", "TwemojiMozilla", sans-serif !important;
+}
+
+html.cfw-skin-washi h1,
+html.cfw-skin-washi h2,
+html.cfw-skin-washi h3,
+html.cfw-skin-washi .proxy-section-name,
+html.cfw-skin-washi .proxy-section-name-left,
+html.cfw-skin-washi .content-title,
+html.cfw-skin-washi .item[data-v-149ea1bd] {
+  font-family: "LXGW WenKai", "Kaiti SC", "KaiTi", "Songti SC", "Georgia", "TwemojiMozilla", serif !important;
+  letter-spacing: 0.03em !important;
+}
+
+html.cfw-skin-washi code,
+html.cfw-skin-washi pre,
+html.cfw-skin-washi .latency,
+html.cfw-skin-washi .log-item,
+html.cfw-skin-washi .conn-item,
+html.cfw-skin-washi .traffic,
+html.cfw-skin-washi .running-time {
+  font-family: "JetBrains Mono", "Cascadia Mono", "Consolas", "Microsoft YaHei UI", "TwemojiMozilla", monospace !important;
+}
+
+/* Protect icon fonts */
+html.cfw-skin-washi .material-icons,
+html.cfw-skin-washi [class*="material-icons"],
+html.cfw-skin-washi i.material-icons,
+html.cfw-skin-washi span.material-icons {
+  font-family: "Material Icons" !important;
+  font-style: normal !important;
+  font-weight: normal !important;
+  letter-spacing: normal !important;
+  text-transform: none !important;
+  white-space: nowrap !important;
+  -webkit-font-feature-settings: "liga" !important;
+  font-feature-settings: "liga" !important;
+  -webkit-font-smoothing: antialiased !important;
+}
+html.cfw-skin-washi .codicon,
+html.cfw-skin-washi [class*="codicon"] {
+  font-family: "codicon" !important;
+}
+
+/* Top Window Titlebar */
+html.cfw-skin-washi .main[data-v-65878d23] {
+  background-color: #100F0D !important;
+  color: #CFC7B8 !important;
+  border-bottom: 1px solid rgba(201, 162, 91, 0.16) !important;
+}
+html.cfw-skin-washi .close[data-v-65878d23] {
+  color: #9E9687 !important;
+}
+html.cfw-skin-washi .close[data-v-65878d23]:hover {
+  background-color: rgba(217, 95, 76, 0.20) !important;
+  color: #ECE6DA !important;
+}
+
+/* Single-layer Sumi Night ink-wash + distant mountains silhouette */
+html.cfw-skin-washi .right-side {
+  background-color: #141311 !important;
+  background-image:
+    radial-gradient(ellipse 640px 380px at 88% 8%, rgba(148, 158, 175, 0.075) 0%, transparent 66%),
+    radial-gradient(ellipse 520px 340px at 10% 20%, rgba(201, 162, 91, 0.05) 0%, transparent 68%),
+    radial-gradient(ellipse 680px 360px at 22% 94%, rgba(95, 108, 128, 0.065) 0%, transparent 64%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 220'%3E%3Cpath d='M0 220 L0 155 Q190 100 390 142 T780 96 T1200 132 L1200 220 Z' fill='%236B7280' opacity='0.09'/%3E%3Cpath d='M160 220 Q360 128 560 156 T960 112 T1200 148 L1200 220 Z' fill='%234B505A' opacity='0.12'/%3E%3Cpath d='M480 220 Q680 158 880 172 T1200 160 L1200 220 Z' fill='%232C2F35' opacity='0.16'/%3E%3C/svg%3E") !important;
+  background-repeat: no-repeat !important;
+  background-position: 0 0, 0 0, 0 0, right bottom !important;
+  background-size: 100% 100%, 100% 100%, 100% 100%, 100% 190px !important;
+}
+html.cfw-skin-washi .main-general-view,
+html.cfw-skin-washi .main-setting-view,
+html.cfw-skin-washi .main-profile-view,
+html.cfw-skin-washi .main-proxy-view,
+html.cfw-skin-washi .main-log-view,
+html.cfw-skin-washi .main-connection-view {
+  background: transparent !important;
+}
+
+/* Sidebar Surface & Vermilion Seal Active Indicator */
+html.cfw-skin-washi .left-side,
+html.cfw-skin-washi .main-main-menu {
+  background-color: #171513 !important;
+  border-right: 1px solid rgba(236, 230, 218, 0.09) !important;
+}
+html.cfw-skin-washi .main-clash-traffic-view {
+  border-bottom: 1px solid rgba(236, 230, 218, 0.08) !important;
+}
+html.cfw-skin-washi .main-clash-traffic-view .grid:first-child .bold-icon:first-child {
+  color: #D95F4C !important;
+}
+html.cfw-skin-washi .main-clash-traffic-view .grid:last-child .bold-icon:first-child {
+  color: #7FA37A !important;
+}
+html.cfw-skin-washi .main-main-menu .running-time {
+  padding-bottom: 44px !important;
+  box-sizing: border-box !important;
+  color: #8E8678 !important;
+}
+html.cfw-skin-washi .item[data-v-149ea1bd] {
+  margin: 2px 8px !important;
+  border-radius: 6px !important;
+  transition: background-color 0.1s ease, color 0.1s ease !important;
+}
+html.cfw-skin-washi .item-none[data-v-149ea1bd] {
+  background-color: transparent !important;
+  color: #B5AC9D !important;
+}
+html.cfw-skin-washi .item-none[data-v-149ea1bd]:hover {
+  background-color: rgba(201, 162, 91, 0.09) !important;
+  color: #ECE6DA !important;
+}
+html.cfw-skin-washi .item[data-v-149ea1bd]:not(.item-none) {
+  background-color: rgba(217, 95, 76, 0.14) !important;
+  color: #F2B5A9 !important;
+  font-weight: 700 !important;
+  box-shadow: inset 3px 0 0 #D95F4C !important;
+}
+html.cfw-skin-washi .selected-top[data-v-149ea1bd],
+html.cfw-skin-washi .selected-bottom[data-v-149ea1bd] {
+  border-radius: 6px !important;
+}
+
+/* Mode Switcher: Compact Centered Segmented Track */
+html.cfw-skin-washi #main-mode-switcher {
+  display: flex !important;
+  justify-content: center !important;
+}
+html.cfw-skin-washi #main-mode-switcher .btns {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 4px !important;
+  padding: 4px !important;
+  width: auto !important;
+  border-radius: 10px !important;
+  background-color: rgba(24, 22, 20, 0.58) !important;
+  border: 1px solid rgba(201, 162, 91, 0.14) !important;
+}
+html.cfw-skin-washi #main-mode-switcher .btns > * {
+  margin: 0 !important;
+  border-radius: 7px !important;
+  box-shadow: none !important;
+}
+html.cfw-skin-washi .bg-\[color\:var\(--mode-switcher-selected-bgc\)\] {
+  background-color: #D95F4C !important;
+}
+
+/* Boxless Strategy Group Sections (Frameless ink-wash layout) */
+html.cfw-skin-washi .proxy-section {
+  background-color: transparent !important;
+  border: 0 !important;
+  border-bottom: 1px solid rgba(236, 230, 218, 0.085) !important;
+  border-radius: 0 !important;
+  margin: 0 20px !important;
+  padding: 9px 6px !important;
+  transition: background-color 0.14s ease !important;
+}
+html.cfw-skin-washi .proxy-section:hover {
+  background-color: rgba(201, 162, 91, 0.045) !important;
+  border-radius: 6px !important;
+}
+html.cfw-skin-washi .proxy-section:has(.sec-icon:nth-child(4)) {
+  border-bottom-color: transparent !important;
+  padding-left: 10px !important;
+  box-shadow: inset 2.5px 0 0 #C9A25B !important;
+  background-color: rgba(201, 162, 91, 0.045) !important;
+  border-radius: 6px !important;
+}
+html.cfw-skin-washi .proxy-section .proxy-section-right {
+  opacity: 0.34 !important;
+  transition: opacity 0.14s ease !important;
+}
+html.cfw-skin-washi .proxy-section:hover .proxy-section-right {
+  opacity: 0.94 !important;
+}
+html.cfw-skin-washi .proxy-section .sec-icon:hover {
+  color: #C9A25B !important;
+  background-color: rgba(201, 162, 91, 0.16) !important;
+}
+html.cfw-skin-washi .proxy-section-name {
+  color: #ECE6DA !important;
+  font-weight: 700 !important;
+  display: flex !important;
+  align-items: center !important;
+}
+html.cfw-skin-washi .proxy-section-name-left {
+  display: flex !important;
+  align-items: center !important;
+  font-size: 15.5px !important;
+  color: #ECE6DA !important;
+}
+html.cfw-skin-washi img.cfw-group-icon {
+  width: 20px !important;
+  height: 20px !important;
+  border-radius: 5px !important;
+  margin-right: 8px !important;
+  background: transparent !important;
+  padding: 0 !important;
+}
+html.cfw-skin-washi img.cfw-group-icon.cfw-icon-mono {
+  filter: invert(0.90) sepia(0.18) brightness(1.02) !important;
+}
+html.cfw-skin-washi .proxy-hint-type {
+  font-family: "JetBrains Mono", "Consolas", monospace !important;
+  font-size: 10px !important;
+  font-weight: 700 !important;
+  margin-left: 8px !important;
+  padding: 1px 5px !important;
+  border-radius: 4px !important;
+  background: rgba(201, 162, 91, 0.15) !important;
+  color: #D4B270 !important;
+}
+html.cfw-skin-washi .proxy-hint-type-selector {
+  background: rgba(217, 95, 76, 0.16) !important;
+  color: #E88777 !important;
+}
+html.cfw-skin-washi .proxy-section .proxy-hint-line {
+  width: 8px !important;
+  opacity: 0.24 !important;
+}
+html.cfw-skin-washi .proxy-section .proxy-hint {
+  padding: 2px 9px !important;
+  border-radius: 999px !important;
+  font-size: 12px !important;
+  background-color: rgba(236, 230, 218, 0.06) !important;
+  border: 0 !important;
+  color: #CFC7B8 !important;
+}
+
+/* Soft Translucent Cards */
+html.cfw-skin-washi .card {
+  background-color: rgba(26, 24, 21, 0.48) !important;
+  border: 1px solid rgba(236, 230, 218, 0.09) !important;
+  border-radius: 8px !important;
+}
+
+/* Ghost Proxy Node Items (borderless at rest, vermilion & ochre when selected) */
+html.cfw-skin-washi .proxy-item {
+  background-color: transparent !important;
+  border: 1px solid transparent !important;
+  border-bottom: 1px solid rgba(236, 230, 218, 0.07) !important;
+  border-radius: 6px !important;
+  box-shadow: none !important;
+  transition: border-color 0.1s ease, background-color 0.1s ease !important;
+}
+html.cfw-skin-washi .proxy-item:hover {
+  background-color: rgba(201, 162, 91, 0.07) !important;
+  border-color: rgba(201, 162, 91, 0.25) !important;
+}
+html.cfw-skin-washi .proxy-item .indicator {
+  display: none !important;
+}
+html.cfw-skin-washi .proxy-item.selected,
+html.cfw-skin-washi .proxy-item-selected {
+  background: linear-gradient(135deg, rgba(201, 162, 91, 0.16) 0%, rgba(217, 95, 76, 0.08) 100%) !important;
+  border-color: rgba(201, 162, 91, 0.26) !important;
+  box-shadow: none !important;
+}
+
+/* Buttons */
+html.cfw-skin-washi .main-button-view,
+html.cfw-skin-washi .update-all-btn {
+  background-color: #9A7130 !important;
+  border: 1px solid rgba(201, 162, 91, 0.50) !important;
+  color: #FAF6EE !important;
+  border-radius: 6px !important;
+}
+html.cfw-skin-washi .main-button-view:hover,
+html.cfw-skin-washi .update-all-btn:hover {
+  background-color: #B4863A !important;
+}
+html.cfw-skin-washi .btns-container .confirm:not(.update-all-btn),
+html.cfw-skin-washi .main-profile-view button,
+html.cfw-skin-washi .main-profile-view .btn {
+  background-color: #1D1B18 !important;
+  border: 1px solid rgba(201, 162, 91, 0.30) !important;
+  color: #ECE6DA !important;
+  border-radius: 6px !important;
+}
+html.cfw-skin-washi .btns-container .confirm:not(.update-all-btn):hover,
+html.cfw-skin-washi .main-profile-view button:hover,
+html.cfw-skin-washi .main-profile-view .btn:hover {
+  background-color: #2D261C !important;
+  border-color: #C9A25B !important;
+}
+
+/* Inputs */
+html.cfw-skin-washi input[type="text"],
+html.cfw-skin-washi input[type="number"],
+html.cfw-skin-washi input[type="password"],
+html.cfw-skin-washi textarea,
+html.cfw-skin-washi select {
+  background-color: #171513 !important;
+  border: 1px solid rgba(236, 230, 218, 0.16) !important;
+  border-radius: 6px !important;
+  color: #ECE6DA !important;
+}
+html.cfw-skin-washi input:focus,
+html.cfw-skin-washi textarea:focus {
+  border-color: #C9A25B !important;
+  outline: none !important;
+}
+
+/* Logs & Connections */
+html.cfw-skin-washi .conn-item:hover,
+html.cfw-skin-washi .log-item:hover {
+  background-color: rgba(201, 162, 91, 0.07) !important;
+}
+
+/* Scrollbar */
+html.cfw-skin-washi ::-webkit-scrollbar {
+  width: 6px !important;
+  height: 6px !important;
+}
+html.cfw-skin-washi ::-webkit-scrollbar-track {
+  background: transparent !important;
+}
+html.cfw-skin-washi ::-webkit-scrollbar-thumb {
+  background: #36322B !important;
+  border-radius: 999px !important;
+}
+html.cfw-skin-washi ::-webkit-scrollbar-thumb:hover {
+  background: #C9A25B !important;
+}
+
+/* Switcher Pill */
+html.cfw-skin-washi #cfw-skin-switcher {
+  background: #1B1916 !important;
+  border-color: rgba(201, 162, 91, 0.34) !important;
+}
+html.cfw-skin-washi #cfw-skin-switcher button {
+  color: #B5AC9D !important;
+}
+html.cfw-skin-washi #cfw-skin-switcher button.active {
+  background: #D95F4C !important;
+  color: #FAF6EE !important;
+}

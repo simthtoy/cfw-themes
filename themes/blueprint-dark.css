@@ -1,0 +1,403 @@
+/* ============================================================================
+ * CFW Theme #1: 图谱 · 深空星空无框暗房 (Deep Starfield Frameless Dark)
+ * Canvas: Pure Starfield + Soft Top Blue-Teal Horizon Glow (ultra light on GPU)
+ * Multi-accent: 蓝 #60A5FA · 青 #2DD4BF · 翠 #34D399 · 琥珀 #F59E0B · 玫红 #FB7185
+ * ============================================================================ */
+
+html.cfw-skin-blueprint,
+html.cfw-skin-blueprint body,
+html.cfw-skin-blueprint :root,
+html.cfw-skin-blueprint .theme-dark,
+html.cfw-skin-blueprint .theme-light {
+  --bgc: #0B0E14 !important;
+  --fgc: #E6E9F0 !important;
+  --bc: rgba(148, 163, 184, 0.13) !important;
+  --mbgc: #0F131B !important;
+  --shadow: rgba(0, 0, 0, 0.28) !important;
+  --general-item-bgc: #151B26 !important;
+  --general-title-c: #F1F5F9 !important;
+  --general-clickable-border-c: rgba(96, 165, 250, 0.34) !important;
+  --general-interface-card-bgc: #141A25 !important;
+  --general-interface-card-fgc: #E6E9F0 !important;
+  --general-interface-card-quote-bgc: #1C2433 !important;
+  --general-settings-icon-c: #2DD4BF !important;
+  --proxy-fake-item-bgc: #0F131C !important;
+  --proxy-item-now-fgc: #7DD3FC !important;
+  --proxy-item-now-bgc: rgba(56, 189, 248, 0.13) !important;
+  --proxy-item-type-bgc: rgba(45, 212, 191, 0.12) !important;
+  --proxy-item-type-fgc: #5EEAD4 !important;
+  --proxy-item-border-c: transparent !important;
+  --proxy-item-selected-border-c: #60A5FA !important;
+  --proxy-item-bgc: transparent !important;
+  --proxy-item-hint-c: #8B95AA !important;
+  --proxy-item-subs-fgc: #E6E9F0 !important;
+  --proxy-item-subs-bgc: #1D2434 !important;
+  --proxy-item-subs-used-bgc: #F59E0B !important;
+  --proxy-item-latency-online-c: #34D399 !important;
+  --proxy-item-latency-offline-c: #FB7185 !important;
+  --mode-switcher-selected-bgc: #2563EB !important;
+  --mode-switcher-selected-fgc: #FFFFFF !important;
+  --mode-switcher-normal-bgc: #141923 !important;
+  --mode-switcher-normal-fgc: #8B95AA !important;
+  --log-item-border-c: rgba(148, 163, 184, 0.08) !important;
+  --log-item-rule-c: #5EEAD4 !important;
+  --log-item-payload-c: #60A5FA !important;
+  --log-list-border-c: rgba(148, 163, 184, 0.11) !important;
+  --profile-card-bgc: rgba(19, 24, 34, 0.50) !important;
+  --profile-card-hint-c: #2DD4BF !important;
+  --profile-list-item-bgc: #151B26 !important;
+  --profile-list-item-cur-bgc: #1A2438 !important;
+  --feedback-link-c: #60A5FA !important;
+  --status-bgc: #080A0F !important;
+  --status-close-hover: rgba(96, 165, 250, 0.18) !important;
+  --switch-bgc: #242C3D !important;
+  --switch-bgc-second: #191F2C !important;
+  --menu-fgc: #94A3B8 !important;
+  --scroll-bar-bgc: #283245 !important;
+  --input-bgc: #0F131B !important;
+  --input-phc: #5A657D !important;
+  --error-text: #FB7185 !important;
+  --mask-c: rgba(6, 9, 14, 0.72) !important;
+  --setting-input-bgc: #0F131B !important;
+  --setting-item-hover-bgc: rgba(96, 165, 250, 0.10) !important;
+}
+
+/* Typography (NEVER use universal * and keep TwemojiMozilla at the END of BOTH stacks!) */
+html.cfw-skin-blueprint,
+html.cfw-skin-blueprint body,
+html.cfw-skin-blueprint #app,
+html.cfw-skin-blueprint input,
+html.cfw-skin-blueprint textarea,
+html.cfw-skin-blueprint select,
+html.cfw-skin-blueprint button {
+  font-family: "Microsoft YaHei UI", "Segoe UI", -apple-system, "TwemojiMozilla", sans-serif !important;
+}
+
+html.cfw-skin-blueprint code,
+html.cfw-skin-blueprint pre,
+html.cfw-skin-blueprint .latency,
+html.cfw-skin-blueprint .log-item,
+html.cfw-skin-blueprint .conn-item,
+html.cfw-skin-blueprint .traffic,
+html.cfw-skin-blueprint .running-time {
+  font-family: "JetBrains Mono", "Cascadia Mono", "Consolas", "Microsoft YaHei UI", "TwemojiMozilla", monospace !important;
+}
+
+/* Protect icon fonts */
+html.cfw-skin-blueprint .material-icons,
+html.cfw-skin-blueprint [class*="material-icons"],
+html.cfw-skin-blueprint i.material-icons,
+html.cfw-skin-blueprint span.material-icons {
+  font-family: "Material Icons" !important;
+  font-style: normal !important;
+  font-weight: normal !important;
+  letter-spacing: normal !important;
+  text-transform: none !important;
+  white-space: nowrap !important;
+  -webkit-font-feature-settings: "liga" !important;
+  font-feature-settings: "liga" !important;
+  -webkit-font-smoothing: antialiased !important;
+}
+html.cfw-skin-blueprint .codicon,
+html.cfw-skin-blueprint [class*="codicon"] {
+  font-family: "codicon" !important;
+}
+
+/* Top Window Titlebar */
+html.cfw-skin-blueprint .main[data-v-65878d23] {
+  background-color: #080A0F !important;
+  color: #CBD5E1 !important;
+  border-bottom: 1px solid rgba(96, 165, 250, 0.14) !important;
+}
+html.cfw-skin-blueprint .close[data-v-65878d23] {
+  color: #94A3B8 !important;
+}
+html.cfw-skin-blueprint .close[data-v-65878d23]:hover {
+  background-color: rgba(96, 165, 250, 0.18) !important;
+  color: #FFFFFF !important;
+}
+
+/* Pure Deep Starfield + Soft Top Blue-Teal Horizon Glow (no crosshairs, ultra light on GPU) */
+html.cfw-skin-blueprint .right-side {
+  background-color: #0B0E14 !important;
+  background-image:
+    radial-gradient(ellipse 760px 220px at 52% 0%, rgba(37, 99, 235, 0.14) 0%, rgba(45, 212, 191, 0.045) 52%, transparent 100%),
+    radial-gradient(ellipse 460px 260px at 8% 96%, rgba(45, 212, 191, 0.055) 0%, transparent 70%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180' viewBox='0 0 180 180'%3E%3Cg fill='%23CBD5E1'%3E%3Ccircle cx='17' cy='24' r='0.7' fill-opacity='0.24'/%3E%3Ccircle cx='63' cy='11' r='1.0' fill-opacity='0.18'/%3E%3Ccircle cx='128' cy='19' r='0.65' fill-opacity='0.28'/%3E%3Ccircle cx='164' cy='46' r='0.85' fill-opacity='0.16'/%3E%3Ccircle cx='42' cy='58' r='0.6' fill-opacity='0.22'/%3E%3Ccircle cx='98' cy='49' r='0.9' fill-opacity='0.20'/%3E%3Ccircle cx='141' cy='83' r='0.7' fill-opacity='0.24'/%3E%3Ccircle cx='22' cy='107' r='0.95' fill-opacity='0.17'/%3E%3Ccircle cx='77' cy='96' r='0.6' fill-opacity='0.26'/%3E%3Ccircle cx='116' cy='124' r='0.8' fill-opacity='0.18'/%3E%3Ccircle cx='169' cy='138' r='0.65' fill-opacity='0.25'/%3E%3Ccircle cx='54' cy='148' r='0.9' fill-opacity='0.16'/%3E%3Ccircle cx='91' cy='169' r='0.7' fill-opacity='0.22'/%3E%3Ccircle cx='147' cy='162' r='0.85' fill-opacity='0.19'/%3E%3Ccircle cx='12' cy='166' r='0.6' fill-opacity='0.20'/%3E%3C/g%3E%3Cg fill='%2393C5FD'%3E%3Ccircle cx='85' cy='31' r='1.1' fill-opacity='0.22'/%3E%3Ccircle cx='152' cy='112' r='1.0' fill-opacity='0.20'/%3E%3Ccircle cx='34' cy='129' r='0.85' fill-opacity='0.22'/%3E%3C/g%3E%3C/svg%3E") !important;
+  background-repeat: no-repeat, no-repeat, repeat !important;
+  background-size: 100% 100%, 100% 100%, 180px 180px !important;
+}
+html.cfw-skin-blueprint .main-general-view,
+html.cfw-skin-blueprint .main-setting-view,
+html.cfw-skin-blueprint .main-profile-view,
+html.cfw-skin-blueprint .main-proxy-view,
+html.cfw-skin-blueprint .main-log-view,
+html.cfw-skin-blueprint .main-connection-view {
+  background: transparent !important;
+}
+
+/* Sidebar Surface & Active Rail */
+html.cfw-skin-blueprint .left-side,
+html.cfw-skin-blueprint .main-main-menu {
+  background-color: #0E121A !important;
+  border-right: 1px solid rgba(148, 163, 184, 0.10) !important;
+}
+html.cfw-skin-blueprint .main-clash-traffic-view {
+  border-bottom: 1px solid rgba(148, 163, 184, 0.08) !important;
+}
+html.cfw-skin-blueprint .main-clash-traffic-view .grid:first-child .bold-icon:first-child {
+  color: #F59E0B !important;
+}
+html.cfw-skin-blueprint .main-clash-traffic-view .grid:last-child .bold-icon:first-child {
+  color: #2DD4BF !important;
+}
+html.cfw-skin-blueprint .main-main-menu .running-time {
+  padding-bottom: 44px !important;
+  box-sizing: border-box !important;
+  color: #64748B !important;
+}
+html.cfw-skin-blueprint .item[data-v-149ea1bd] {
+  margin: 2px 8px !important;
+  border-radius: 7px !important;
+  transition: background-color 0.1s ease, color 0.1s ease !important;
+}
+html.cfw-skin-blueprint .item-none[data-v-149ea1bd] {
+  background-color: transparent !important;
+  color: #94A3B8 !important;
+}
+html.cfw-skin-blueprint .item-none[data-v-149ea1bd]:hover {
+  background-color: rgba(96, 165, 250, 0.08) !important;
+  color: #E2E8F0 !important;
+}
+html.cfw-skin-blueprint .item[data-v-149ea1bd]:not(.item-none) {
+  background-color: rgba(37, 99, 235, 0.22) !important;
+  color: #93C5FD !important;
+  font-weight: 600 !important;
+  box-shadow: inset 3px 0 0 #60A5FA !important;
+}
+html.cfw-skin-blueprint .selected-top[data-v-149ea1bd],
+html.cfw-skin-blueprint .selected-bottom[data-v-149ea1bd] {
+  border-radius: 7px !important;
+}
+
+/* Mode Switcher: Compact Centered Segmented Track */
+html.cfw-skin-blueprint #main-mode-switcher {
+  display: flex !important;
+  justify-content: center !important;
+}
+html.cfw-skin-blueprint #main-mode-switcher .btns {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 4px !important;
+  padding: 4px !important;
+  width: auto !important;
+  border-radius: 10px !important;
+  background-color: rgba(15, 20, 30, 0.55) !important;
+  border: 1px solid rgba(148, 163, 184, 0.10) !important;
+}
+html.cfw-skin-blueprint #main-mode-switcher .btns > * {
+  margin: 0 !important;
+  border-radius: 7px !important;
+  box-shadow: none !important;
+}
+html.cfw-skin-blueprint .proxy-type-list,
+html.cfw-skin-blueprint .group-type-list {
+  border-radius: 8px !important;
+}
+html.cfw-skin-blueprint .bg-\[color\:var\(--mode-switcher-selected-bgc\)\] {
+  background-color: #2563EB !important;
+}
+
+/* Boxless Strategy Group Sections (borderless at rest, accent bar when expanded) */
+html.cfw-skin-blueprint .proxy-section {
+  background-color: transparent !important;
+  border: 0 !important;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.10) !important;
+  border-radius: 0 !important;
+  margin: 0 20px !important;
+  padding: 9px 6px !important;
+  transition: background-color 0.14s ease !important;
+}
+html.cfw-skin-blueprint .proxy-section:hover {
+  background-color: rgba(96, 165, 250, 0.045) !important;
+  border-radius: 6px !important;
+}
+html.cfw-skin-blueprint .proxy-section:has(.sec-icon:nth-child(4)) {
+  border-bottom-color: transparent !important;
+  padding-left: 10px !important;
+  box-shadow: inset 2.5px 0 0 #60A5FA !important;
+  background-color: rgba(96, 165, 250, 0.04) !important;
+  border-radius: 6px !important;
+}
+html.cfw-skin-blueprint .proxy-section .proxy-section-right {
+  opacity: 0.34 !important;
+  transition: opacity 0.14s ease !important;
+}
+html.cfw-skin-blueprint .proxy-section:hover .proxy-section-right {
+  opacity: 0.94 !important;
+}
+html.cfw-skin-blueprint .proxy-section .sec-icon:hover {
+  color: #60A5FA !important;
+  background-color: rgba(96, 165, 250, 0.16) !important;
+}
+html.cfw-skin-blueprint .proxy-section-name {
+  color: #F1F5F9 !important;
+  font-weight: 600 !important;
+  letter-spacing: 0.015em !important;
+  display: flex !important;
+  align-items: center !important;
+}
+html.cfw-skin-blueprint .proxy-section-name-left {
+  display: flex !important;
+  align-items: center !important;
+  font-size: 15.5px !important;
+  font-weight: 600 !important;
+  color: #F1F5F9 !important;
+}
+html.cfw-skin-blueprint img.cfw-group-icon {
+  width: 20px !important;
+  height: 20px !important;
+  border-radius: 5px !important;
+  margin-right: 8px !important;
+  background: transparent !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
+}
+html.cfw-skin-blueprint img.cfw-group-icon.cfw-icon-mono {
+  filter: invert(0.93) brightness(1.06) !important;
+}
+html.cfw-skin-blueprint .proxy-hint-type {
+  font-family: "JetBrains Mono", "Consolas", monospace !important;
+  font-size: 10px !important;
+  font-weight: 700 !important;
+  margin-left: 8px !important;
+  padding: 1px 5px !important;
+  border-radius: 4px !important;
+  background: rgba(45, 212, 191, 0.14) !important;
+  color: #5EEAD4 !important;
+}
+html.cfw-skin-blueprint .proxy-hint-type-selector {
+  background: rgba(52, 211, 153, 0.14) !important;
+  color: #6EE7B7 !important;
+}
+html.cfw-skin-blueprint .proxy-section .proxy-hint-line {
+  width: 8px !important;
+  opacity: 0.24 !important;
+}
+html.cfw-skin-blueprint .proxy-section .proxy-hint {
+  padding: 2px 9px !important;
+  border-radius: 999px !important;
+  font-size: 12px !important;
+  background-color: rgba(148, 163, 184, 0.08) !important;
+  border: 0 !important;
+  color: #CBD5E1 !important;
+}
+
+/* Ghost Proxy Node Items (borderless at rest, soft glow when selected) */
+html.cfw-skin-blueprint .proxy-item {
+  background-color: transparent !important;
+  border: 1px solid transparent !important;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.08) !important;
+  border-radius: 6px !important;
+  box-shadow: none !important;
+  transition: border-color 0.1s ease, background-color 0.1s ease !important;
+}
+html.cfw-skin-blueprint .proxy-item:hover {
+  background-color: rgba(96, 165, 250, 0.075) !important;
+  border-color: rgba(45, 212, 191, 0.24) !important;
+}
+html.cfw-skin-blueprint .proxy-item .indicator {
+  display: none !important;
+}
+html.cfw-skin-blueprint .proxy-item.selected,
+html.cfw-skin-blueprint .proxy-item-selected {
+  background: linear-gradient(135deg, rgba(59, 130, 246, 0.17) 0%, rgba(45, 212, 191, 0.08) 100%) !important;
+  border-color: rgba(96, 165, 250, 0.24) !important;
+  box-shadow: none !important;
+}
+
+/* Soft Translucent Cards & Panels */
+html.cfw-skin-blueprint .card {
+  background-color: rgba(16, 21, 31, 0.48) !important;
+  border: 1px solid rgba(148, 163, 184, 0.09) !important;
+  border-radius: 10px !important;
+}
+
+/* Buttons */
+html.cfw-skin-blueprint .main-button-view,
+html.cfw-skin-blueprint .update-all-btn {
+  background-color: #1D4ED8 !important;
+  border: 1px solid rgba(96, 165, 250, 0.42) !important;
+  color: #F0F9FF !important;
+  border-radius: 7px !important;
+}
+html.cfw-skin-blueprint .main-button-view:hover,
+html.cfw-skin-blueprint .update-all-btn:hover {
+  background-color: #2563EB !important;
+}
+html.cfw-skin-blueprint .btns-container .confirm:not(.update-all-btn),
+html.cfw-skin-blueprint .main-profile-view button,
+html.cfw-skin-blueprint .main-profile-view .btn {
+  background-color: #161D2B !important;
+  border: 1px solid rgba(96, 165, 250, 0.28) !important;
+  color: #E2E8F0 !important;
+  border-radius: 7px !important;
+}
+html.cfw-skin-blueprint .btns-container .confirm:not(.update-all-btn):hover,
+html.cfw-skin-blueprint .main-profile-view button:hover,
+html.cfw-skin-blueprint .main-profile-view .btn:hover {
+  background-color: #1E3A5F !important;
+  border-color: #60A5FA !important;
+}
+
+/* Inputs */
+html.cfw-skin-blueprint input[type="text"],
+html.cfw-skin-blueprint input[type="number"],
+html.cfw-skin-blueprint input[type="password"],
+html.cfw-skin-blueprint textarea,
+html.cfw-skin-blueprint select {
+  background-color: #0F131B !important;
+  border: 1px solid rgba(148, 163, 184, 0.18) !important;
+  border-radius: 7px !important;
+  color: #E6E9F0 !important;
+}
+html.cfw-skin-blueprint input:focus,
+html.cfw-skin-blueprint textarea:focus {
+  border-color: #60A5FA !important;
+  outline: none !important;
+}
+
+/* Logs & Connections */
+html.cfw-skin-blueprint .conn-item:hover,
+html.cfw-skin-blueprint .log-item:hover {
+  background-color: rgba(45, 212, 191, 0.06) !important;
+}
+
+/* Slim Scrollbars */
+html.cfw-skin-blueprint ::-webkit-scrollbar {
+  width: 6px !important;
+  height: 6px !important;
+}
+html.cfw-skin-blueprint ::-webkit-scrollbar-track {
+  background: transparent !important;
+}
+html.cfw-skin-blueprint ::-webkit-scrollbar-thumb {
+  background: #2C374D !important;
+  border-radius: 999px !important;
+}
+html.cfw-skin-blueprint ::-webkit-scrollbar-thumb:hover {
+  background: #60A5FA !important;
+}
+
+/* Switcher Pill */
+html.cfw-skin-blueprint #cfw-skin-switcher {
+  background: #131822 !important;
+  border-color: rgba(96, 165, 250, 0.32) !important;
+}
+html.cfw-skin-blueprint #cfw-skin-switcher button {
+  color: #94A3B8 !important;
+}
+html.cfw-skin-blueprint #cfw-skin-switcher button.active {
+  background: #2563EB !important;
+  color: #FFFFFF !important;
+}
